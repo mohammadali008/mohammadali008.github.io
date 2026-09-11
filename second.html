@@ -3,16 +3,243 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>محمدمهرپور</title>
+  <title>MACV چندرسانه‌ای | محمدمهرپور</title>
+  <meta name="description" content="محمدمهرپور — گیتار، پیانو، تدوین ویدیو و تولید محتوای چندرسانه‌ای MACV. macv.top/second.html"/>
+  <meta name="author" content="محمدمهرپور"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="https://macv.top/second.html"/>
+  <link rel="alternate" hreflang="fa" href="https://macv.top/second.html"/>
+  <link rel="alternate" hreflang="en" href="https://macv.top/index_en.html#activities"/>
+  <meta property="og:title" content="MACV Multimedia — محمدمهرپور"/>
+  <meta property="og:description" content="Guitar, piano, video editing — MACV multimedia by Mohammad Mehrpour"/>
+  <meta property="og:url" content="https://macv.top/second.html"/>
+  <meta property="og:image" content="https://macv.top/assets/profile-mehrpour.jpg"/>
+  <meta name="theme-color" content="#ff2e1a"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/site.css"/>
+  <link rel="stylesheet" href="css/second.css"/>
 </head>
-<body>
-  <header class="topbar"><div class="container topbar-inner"><a href="index.html">MACV</a></div></header>
-  <section class="hero"><div class="container hero-grid">
-    <div><h1>محمدمهرپور</h1><p class="lead">موسیقی · آموزش</p></div>
-    <figure class="hero-portrait"><img src="https://uploadkon.ir/uploads/674a05_25insta-profile.png" alt=""/></figure>
-  </div></section>
-  <main class="container section"><a class="btn btn-primary" href="https://t.me/ma_mehrpoor">تلگرام</a></main>
+<body class="page-second">
+  <a class="skip-link" href="#intro">پرش به محتوا</a>
+
+  <div class="mobile-bar">
+    <a class="rail-brand" href="#top"><span></span> محمدمهرپور</a>
+    <button class="burger" id="burger" type="button" aria-label="باز کردن منو" aria-expanded="false" aria-controls="menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <div class="mobile-sheet" id="mobile-sheet" hidden>
+    <div class="mobile-sheet-panel">
+      <nav class="rail-nav menu" id="menu">
+        <a class="rail-link" data-rail="intro" href="#intro"><span class="rail-link-icon"><i class="fas fa-user"></i></span><span class="rail-link-label">معرفی</span></a>
+        <a class="rail-link" data-rail="video" href="#video"><span class="rail-link-icon"><i class="fas fa-film"></i></span><span class="rail-link-label">ویدیو</span></a>
+        <a class="rail-link" data-rail="skills" href="#skills"><span class="rail-link-icon"><i class="fas fa-guitar"></i></span><span class="rail-link-label">مهارت‌ها</span></a>
+        <a class="rail-link" data-rail="connect" href="#connect"><span class="rail-link-icon"><i class="fas fa-paper-plane"></i></span><span class="rail-link-label">ارتباط</span></a>
+        <a class="rail-link" data-rail="home" href="index.html"><span class="rail-link-icon"><i class="fas fa-house"></i></span><span class="rail-link-label">پورتفولیو</span></a>
+        <a class="rail-link rail-link--lang" data-rail="lang" href="index_en.html#activities"><span class="rail-link-icon"><i class="fas fa-globe"></i></span><span class="rail-link-label">English</span></a>
+      </nav>
+    </div>
+  </div>
+
+  <nav class="dock dock--second" aria-label="میان‌بر">
+    <a href="#intro" title="معرفی"><i class="fas fa-user"></i></a>
+    <a href="#video" title="ویدیو"><i class="fas fa-play"></i></a>
+    <a href="#connect" title="ارتباط"><i class="fas fa-envelope"></i></a>
+  </nav>
+
+  <div class="shell">
+    <aside class="rail" aria-label="ناوبری چندرسانه‌ای">
+      <a class="rail-brand" href="#top"><span></span> محمدمهرپور</a>
+      <p class="rail-status"><i class="fas fa-circle"></i> گیتار · پیانو · تدوین</p>
+      <nav class="rail-nav" aria-label="بخش‌ها">
+        <a class="rail-link" data-rail="intro" href="#intro"><span class="rail-link-icon"><i class="fas fa-user"></i></span><span class="rail-link-label">معرفی</span></a>
+        <a class="rail-link" data-rail="video" href="#video"><span class="rail-link-icon"><i class="fas fa-film"></i></span><span class="rail-link-label">ویدیو</span></a>
+        <a class="rail-link" data-rail="skills" href="#skills"><span class="rail-link-icon"><i class="fas fa-guitar"></i></span><span class="rail-link-label">مهارت‌ها</span></a>
+        <a class="rail-link" data-rail="connect" href="#connect"><span class="rail-link-icon"><i class="fas fa-paper-plane"></i></span><span class="rail-link-label">ارتباط</span></a>
+        <a class="rail-link" data-rail="home" href="index.html"><span class="rail-link-icon"><i class="fas fa-house"></i></span><span class="rail-link-label">پورتفولیو</span></a>
+      </nav>
+      <div class="rail-foot">
+        <a class="rail-link rail-link--lang" data-rail="lang" href="index_en.html#activities"><span class="rail-link-icon"><i class="fas fa-globe"></i></span><span class="rail-link-label">English</span></a>
+      </div>
+    </aside>
+
+    <div class="main-flow">
+      <header class="hero-band" id="top">
+        <div class="hero-cine-bg" id="hero-cine-bg" aria-hidden="true">
+          <img src="assets/second-reel-01.png" alt="" class="is-active" decoding="async"/>
+          <img src="assets/second-reel-02.png" alt="" decoding="async"/>
+          <img src="assets/second-reel-03.png" alt="" decoding="async"/>
+        </div>
+        <div class="hero-grain"></div>
+        <div class="container hero-band-inner">
+          <span class="hero-eyebrow"><i class="fas fa-circle-play"></i> بخش چندرسانه‌ای · MACV</span>
+          <h1 class="hero-title">محمد<em>مهرپور</em></h1>
+          <p class="hero-lead">نوازنده و تدوین‌گر — تمرکز روی <strong>گیتار</strong>، <strong>پیانو</strong>، <strong>تدوین ویدیو</strong> و صدا. این بخش MACV برای نمایش مهارت‌های هنری محمدمهرپور جدا از پورتفولیو فنی اصلی است.</p>
+        </div>
+      </header>
+
+      <div class="container bento-intro">
+        <figure class="profile-wrap">
+          <div class="profile-card glass-strong">
+            <img src="assets/profile-mehrpour.jpg" width="184" height="184" alt="محمدمهرپور — بخش چندرسانه‌ای MACV"/>
+          </div>
+        </figure>
+        <div class="glass-strong bento-stats">
+          <div class="stat-cell"><strong>گیتار</strong><span>نوازندگی و ریتم‌سازی</span></div>
+          <div class="stat-cell"><strong>پیانو</strong><span>ملودی و هارمونی</span></div>
+          <div class="stat-cell"><strong>تدوین</strong><span>برش، رنگ و خروجی</span></div>
+          <div class="stat-cell"><strong>صدا</strong><span>میکس و هم‌زمانی</span></div>
+          <div class="chips chips-row">
+            <span class="chip"><i class="fas fa-guitar"></i> Guitar</span>
+            <span class="chip"><i class="fas fa-music"></i> Piano</span>
+            <span class="chip"><i class="fas fa-scissors"></i> Edit</span>
+            <span class="chip"><i class="fas fa-headphones"></i> Audio</span>
+          </div>
+        </div>
+        <div class="bento-actions">
+          <a class="btn btn-hot" href="#video"><i class="fas fa-play"></i> تماشای ویدیو</a>
+          <a class="btn btn-glass" href="#connect"><i class="fas fa-paper-plane"></i> ارتباط</a>
+          <a class="btn btn-glass" href="index.html"><i class="fas fa-arrow-right"></i> پورتفولیو</a>
+        </div>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          گیتار · پیانو · تدوین ویدیو · صدا · محمدمهرپور · MACV ·
+          گیتار · پیانو · تدوین ویدیو · صدا · محمدمهرپور · MACV ·
+        </div>
+      </div>
+
+      <main>
+        <section id="intro" class="section container reveal">
+          <div class="section-head section-head--justify">
+            <span class="section-num">۰۱</span>
+            <h2>معرفی</h2>
+            <p class="section-desc">گیتار، پیانو، تدوین ویدیو — بخش هنری MACV</p>
+          </div>
+          <div class="glass-strong prose-panel prose-panel--justify">
+            <p>من <strong>محمدمهرپور</strong> هستم و در این صفحه مهارت‌های هنری‌ام را نشان می‌دهم: اجرای <strong>گیتار</strong> و <strong>پیانو</strong>، <strong>تدوین ویدیو</strong> (برش، ریتم، رنگ‌گذاری و تیتر) و کار با <strong>صدا</strong> برای هم‌خوان شدن تصویر و موسیقی.</p>
+            <p>شوریل پایین از سه صحنه اختصاصی (گیتار، پیانو، تدوین) ساخته می‌شود؛ می‌توانید پخش را کنترل کنید و خروجی <span lang="en" dir="ltr">WebM</span> بگیرید. برای پورتفولیو فنی و همکاری پروژه‌ای به <a href="index.html">macv.top</a> برگردید.</p>
+          </div>
+        </section>
+
+        <section id="video" class="section container reveal">
+          <div class="section-head section-head--justify">
+            <span class="section-num">۰۲</span>
+            <h2>ویدیوی چندرسانه‌ای</h2>
+            <p class="section-desc">سه صحنه: گیتار · پیانو · تدوین ویدیو</p>
+          </div>
+          <div class="video-block">
+            <div class="video-stage" id="video-stage" aria-label="ویدیو تعاملی چندرسانه‌ای">
+              <canvas class="reel-canvas" id="reel-canvas"></canvas>
+              <img class="reel-frame" src="assets/second-reel-01.png" alt="" hidden decoding="async"/>
+              <img class="reel-frame" src="assets/second-reel-02.png" alt="" hidden decoding="async"/>
+              <img class="reel-frame" src="assets/second-reel-03.png" alt="" hidden decoding="async"/>
+              <div class="video-hotspots" aria-hidden="true">
+                <button type="button" class="hotspot is-active" data-reel-index="0" style="--x:24%;--y:48%"></button>
+                <button type="button" class="hotspot" data-reel-index="1" style="--x:52%;--y:55%"></button>
+                <button type="button" class="hotspot" data-reel-index="2" style="--x:78%;--y:42%"></button>
+              </div>
+              <span class="video-badge">ضبط · محمدمهرپور</span>
+              <div class="video-ui">
+                <div class="video-caption" data-reel-caption>
+                  <h3>گیتار</h3>
+                  <p>محمدمهرپور — ریتم و اجرا</p>
+                </div>
+                <div class="video-controls">
+                  <button type="button" id="reel-toggle" aria-label="توقف / پخش"><i class="fas fa-pause"></i></button>
+                  <div class="video-scrub" id="video-scrub" role="slider" aria-valuemin="0" aria-valuemax="100" tabindex="0">
+                    <i id="reel-progress"></i>
+                  </div>
+                  <div class="video-dots">
+                    <button type="button" class="is-active" aria-label="صحنه ۱"></button>
+                    <button type="button" aria-label="صحنه ۲"></button>
+                    <button type="button" aria-label="صحنه ۳"></button>
+                  </div>
+                  <button type="button" class="btn btn-glass btn-mini" id="reel-export" data-export-name="macv-second-mehrpour.webm" title="دانلود ویدیو"><i class="fas fa-download"></i></button>
+                </div>
+              </div>
+            </div>
+            <div class="reel-tabs" role="tablist">
+              <button type="button" class="reel-tab is-active" data-reel-index="0">گیتار<small>نوازندگی و ریتم</small></button>
+              <button type="button" class="reel-tab" data-reel-index="1">پیانو<small>ملودی و هارمونی</small></button>
+              <button type="button" class="reel-tab" data-reel-index="2">تدوین<small>برش و رنگ ویدیو</small></button>
+            </div>
+          </div>
+          <script type="application/json" id="reel-data">
+            [
+              {"title":"گیتار","text":"اجرای زنده و ریتم‌سازی — محمدمهرپور"},
+              {"title":"پیانو","text":"ملودی، آکورد و فضای موسیقی"},
+              {"title":"تدوین ویدیو","text":"برش، رنگ، صدا و خروجی نهایی"}
+            ]
+          </script>
+        </section>
+
+        <section id="skills" class="section container reveal">
+          <div class="section-head section-head--justify">
+            <span class="section-num">۰۳</span>
+            <h2>مهارت‌ها</h2>
+            <p class="section-desc">حوزه‌های کاری محمدمهرپور در این بخش</p>
+          </div>
+          <div class="cards second-theme-cards">
+            <article class="card glass second-theme-card">
+              <span class="second-theme-icon" data-theme="guitar"><i class="fas fa-guitar"></i></span>
+              <h3>گیتار</h3>
+              <p>نوازندگی آکوستیک و الکتریک، ریتم‌سازی برای ویدیو و اجرای زنده؛ هماهنگ با بیت و ساختار قطعه.</p>
+            </article>
+            <article class="card glass second-theme-card">
+              <span class="second-theme-icon" data-theme="piano"><i class="fas fa-music"></i></span>
+              <h3>پیانو</h3>
+              <p>ملودی و هارمونی، آکوردهای پایه و لایه‌گذاری برای موسیقی پس‌زمینه و intro/outro ویدیو.</p>
+            </article>
+            <article class="card glass second-theme-card">
+              <span class="second-theme-icon" data-theme="edit"><i class="fas fa-film"></i></span>
+              <h3>تدوین ویدیو</h3>
+              <p>برش ریتمیک، ترنزیشن، رنگ‌گذاری، زیرنویس و خروجی برای یوتیوب و شبکه‌های اجتماعی.</p>
+            </article>
+            <article class="card glass second-theme-card">
+              <span class="second-theme-icon" data-theme="audio"><i class="fas fa-headphones"></i></span>
+              <h3>صدا و میکس</h3>
+              <p>تنظیم سطح صدا، حذف نویز سبک، هم‌زمانی با تصویر و آماده‌سازی برای انتشار.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="connect" class="section container reveal">
+          <div class="section-head section-head--justify">
+            <span class="section-num">۰۴</span>
+            <h2>ارتباط</h2>
+            <p class="section-desc">شبکه‌ها و بازگشت به پورتفولیو</p>
+          </div>
+          <div class="glass-strong contact-panel">
+            <div class="contact-grid contact-grid--second">
+              <a class="contact-tile" data-contact="youtube" href="https://www.youtube.com/@biabepors" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="fab fa-youtube"></i></span>
+                <span class="contact-label">YouTube</span>
+              </a>
+              <a class="contact-tile" data-contact="telegram" href="https://t.me/pro_man008" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="fab fa-telegram-plane"></i></span>
+                <span class="contact-label">تلگرام</span>
+              </a>
+              <a class="contact-tile" data-contact="portfolio" href="index.html#activities">
+                <span class="contact-icon" aria-hidden="true"><i class="fas fa-wand-magic-sparkles"></i></span>
+                <span class="contact-label">فعالیت‌ها</span>
+              </a>
+              <a class="contact-tile" data-contact="home" href="index.html">
+                <span class="contact-icon" aria-hidden="true"><i class="fas fa-house"></i></span>
+                <span class="contact-label">پورتفولیو</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">محمدمهرپور · MACV چندرسانه‌ای · <a href="index.html">macv.top</a></footer>
+    </div>
+  </div>
+
   <script src="js/site.js"></script>
 </body>
 </html>

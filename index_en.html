@@ -4,42 +4,50 @@
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>MohammadAli Fathi | AI Engineer, Python/Django Backend &amp; Data</title>
-  <meta name="description" content="MohammadAli Fathi — 7+ years as AI engineer, Python/Django backend developer, automation engineer, and data analyst (technical &amp; financial). Portfolio at macv.top."/>
+  <meta name="description" content="MohammadAli Fathi — AI engineer, Python/Django backend, automation, and data analysis (technical &amp; financial). Side activities: YouTube, open source, multimedia."/>
   <link rel="canonical" href="https://macv.top/index_en.html"/>
   <link rel="alternate" hreflang="fa" href="https://macv.top/"/>
   <link rel="alternate" hreflang="en" href="https://macv.top/index_en.html"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="css/site.css"/>
 </head>
 <body>
   <div class="mobile-bar">
     <a class="rail-brand" href="#top"><span></span> MohammadAli Fathi</a>
-    <button class="burger" id="burger" type="button"><i class="fas fa-bars"></i></button>
+    <button class="burger" id="burger" type="button" aria-label="Open menu"><i class="fas fa-bars"></i></button>
   </div>
   <div class="mobile-sheet" id="mobile-sheet" hidden>
     <div class="mobile-sheet-panel">
       <nav class="rail-nav menu" id="menu">
-        <a href="#about">About</a>
-        <a href="#video">Video</a>
-        <a href="#contact">Contact</a>
-        <a class="lang-switch" href="index.html">فارسی</a>
+        <a class="rail-link" data-rail="about" href="#about"><span class="rail-link-icon"><i class="fas fa-user"></i></span><span class="rail-link-label">About me</span></a>
+        <a class="rail-link" data-rail="video" href="#video"><span class="rail-link-icon"><i class="fas fa-film"></i></span><span class="rail-link-label">Video</span></a>
+        <a class="rail-link" data-rail="activities" href="#activities"><span class="rail-link-icon"><i class="fas fa-wand-magic-sparkles"></i></span><span class="rail-link-label">Side activities</span></a>
+        <a class="rail-link" data-rail="contact" href="#contact"><span class="rail-link-icon"><i class="fas fa-paper-plane"></i></span><span class="rail-link-label">Contact me</span></a>
+        <a class="rail-link rail-link--lang" data-rail="lang" href="index.html"><span class="rail-link-icon"><i class="fas fa-globe"></i></span><span class="rail-link-label">فارسی</span></a>
       </nav>
     </div>
   </div>
-  <nav class="dock"><a href="#about"><i class="fas fa-user"></i></a><a href="#video"><i class="fas fa-play"></i></a><a href="#contact"><i class="fas fa-envelope"></i></a></nav>
+  <nav class="dock" aria-label="Shortcuts">
+    <a href="#about" title="About me"><i class="fas fa-user"></i></a>
+    <a href="#video" title="Video"><i class="fas fa-play"></i></a>
+    <a href="#contact" title="Contact me"><i class="fas fa-envelope"></i></a>
+  </nav>
 
   <div class="shell">
-    <aside class="rail">
+    <aside class="rail" aria-label="Main navigation">
       <a class="rail-brand" href="#top"><span></span> MohammadAli Fathi</a>
-      <p class="rail-status"><i class="fas fa-circle"></i> Available</p>
-      <nav class="rail-nav">
-        <a href="#about">About</a>
-        <a href="#video">Video</a>
-        <a href="#contact">Contact</a>
+      <p class="rail-status"><i class="fas fa-circle"></i> Open to new projects</p>
+      <nav class="rail-nav" aria-label="Sections">
+        <a class="rail-link" data-rail="about" href="#about"><span class="rail-link-icon"><i class="fas fa-user"></i></span><span class="rail-link-label">About me</span></a>
+        <a class="rail-link" data-rail="video" href="#video"><span class="rail-link-icon"><i class="fas fa-film"></i></span><span class="rail-link-label">Video</span></a>
+        <a class="rail-link" data-rail="activities" href="#activities"><span class="rail-link-icon"><i class="fas fa-wand-magic-sparkles"></i></span><span class="rail-link-label">Side activities</span></a>
+        <a class="rail-link" data-rail="contact" href="#contact"><span class="rail-link-icon"><i class="fas fa-paper-plane"></i></span><span class="rail-link-label">Contact me</span></a>
       </nav>
-      <div class="rail-foot"><a class="lang-switch" href="index.html">فارسی</a></div>
+      <div class="rail-foot">
+        <a class="rail-link rail-link--lang" data-rail="lang" href="index.html"><span class="rail-link-icon"><i class="fas fa-globe"></i></span><span class="rail-link-label">فارسی</span></a>
+      </div>
     </aside>
+
     <div class="main-flow">
       <header class="hero-band" id="top">
         <div class="hero-cine-bg" id="hero-cine-bg">
@@ -49,9 +57,10 @@
         </div>
         <div class="container hero-band-inner">
           <h1 class="hero-title">MohammadAli <em>Fathi</em></h1>
-          <p class="hero-lead">7+ years — AI engineering, Python/Django backend, automation &amp; data analysis</p>
+          <p class="hero-lead">AI engineer and Python/Django backend developer with 7+ years of experience — automation, APIs, and data analysis in technical and financial domains.</p>
         </div>
       </header>
+
       <div class="container bento-intro">
         <figure class="profile-wrap">
           <div class="profile-card glass-strong">
@@ -59,11 +68,28 @@
           </div>
         </figure>
         <div class="glass-strong bento-stats"><p style="margin:0;color:var(--muted)">7+ years · AI · Django · Automation · Data</p></div>
-        <div class="bento-actions"><a class="btn btn-hot" href="#contact">Contact</a></div>
+        <div class="bento-actions"><a class="btn btn-hot" href="#contact">Contact me</a></div>
       </div>
+
       <main>
-        <section id="about" class="section container reveal"><div class="glass-strong prose-panel"><p>AI engineer and Python/Django backend developer with 7+ years of experience. I build automation workflows, APIs, and data pipelines for technical and financial analytics.</p></div></section>
+        <section id="about" class="section container reveal">
+          <div class="section-head">
+            <span class="section-num">01</span>
+            <h2>About me</h2>
+            <p class="section-desc">Professional focus and collaboration areas</p>
+          </div>
+          <div class="glass-strong prose-panel">
+            <p>I am an <strong>AI engineer</strong> and <strong>Python/Django backend developer</strong> with 7+ years of experience building production services, data pipelines, and automation workflows.</p>
+            <p>I also work as a <strong>data analyst</strong> in technical and financial contexts — from ETL and dashboards to KPI reporting and decision support.</p>
+          </div>
+        </section>
+
         <section id="video" class="section container reveal">
+          <div class="section-head">
+            <span class="section-num">02</span>
+            <h2>Video portfolio</h2>
+            <p class="section-desc">Interactive showreel — brand, code, and data</p>
+          </div>
           <div class="video-block">
             <div class="video-stage">
               <canvas id="reel-canvas" class="reel-canvas"></canvas>
@@ -71,24 +97,84 @@
               <img class="reel-frame" src="assets/reel-macv-02.png" hidden alt=""/>
               <img class="reel-frame" src="assets/reel-macv-03.png" hidden alt=""/>
               <div class="video-ui">
-                <div class="video-caption" data-reel-caption><h3>Brand</h3><p></p></div>
+                <div class="video-caption" data-reel-caption><h3>Brand</h3><p>Professional intro</p></div>
                 <div class="video-controls">
-                  <button id="reel-toggle" type="button"><i class="fas fa-pause"></i></button>
-                  <div class="video-dots"><button class="is-active"></button><button></button><button></button></div>
+                  <button id="reel-toggle" type="button" aria-label="Play / pause"><i class="fas fa-pause"></i></button>
+                  <div class="video-dots"><button class="is-active" type="button" aria-label="Scene 1"></button><button type="button" aria-label="Scene 2"></button><button type="button" aria-label="Scene 3"></button></div>
                 </div>
               </div>
             </div>
             <div class="reel-tabs">
-              <button class="reel-tab is-active" data-reel-index="0">Brand</button>
-              <button class="reel-tab" data-reel-index="1">Code</button>
-              <button class="reel-tab" data-reel-index="2">Data</button>
+              <button class="reel-tab is-active" type="button" data-reel-index="0">Brand</button>
+              <button class="reel-tab" type="button" data-reel-index="1">Code</button>
+              <button class="reel-tab" type="button" data-reel-index="2">Data</button>
             </div>
           </div>
-          <script type="application/json" id="reel-data">[{"title":"Brand","text":""},{"title":"Code","text":""},{"title":"Data","text":""}]</script>
+          <script type="application/json" id="reel-data">[{"title":"Brand","text":"MohammadAli Fathi"},{"title":"Python & backend","text":"APIs and Django"},{"title":"Data & AI","text":"Analytics and automation"}]</script>
         </section>
-        <section id="contact" class="section container reveal"><a class="btn btn-hot" href="mailto:mohammad.work0076@gmail.com">Email</a></section>
+
+        <section id="activities" class="section container reveal">
+          <div class="section-head">
+            <span class="section-num">03</span>
+            <h2>Side activities</h2>
+            <p class="section-desc">Education, content, and personal projects alongside client work</p>
+          </div>
+          <div class="glass-strong activities-panel">
+            <p class="activities-panel-lead">These channels run in parallel to project delivery: public teaching, open-source contributions, community presence, and the MACV multimedia experience.</p>
+            <div class="activity-list">
+              <article class="activity-item">
+                <h3>BiaBePors — YouTube</h3>
+                <p>Educational channel for programming, Python, data concepts, and AI fundamentals for Persian-speaking audiences. Practical, step-by-step learning paths.</p>
+                <a class="btn btn-glass btn-mini" href="https://www.youtube.com/@biabepors" target="_blank" rel="noopener noreferrer">View channel</a>
+              </article>
+              <article class="activity-item">
+                <h3>GitHub — open source</h3>
+                <p>Sample code, automation scripts, and experimental projects. Issues and pull requests welcome on Python and data-related repos.</p>
+                <a class="btn btn-glass btn-mini" href="https://github.com/mohammadali008" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+              </article>
+              <article class="activity-item">
+                <h3>MACV multimedia page</h3>
+                <p>Interactive side experience focused on music and audiovisual branding. UI is primarily Persian; content is visual and universal.</p>
+                <a class="btn btn-glass btn-mini" href="second.html">Open multimedia</a>
+              </article>
+              <article class="activity-item">
+                <h3>Telegram</h3>
+                <p>Direct channel for quick technical questions, collaboration, and sharing learning resources.</p>
+                <a class="btn btn-glass btn-mini" href="https://t.me/pro_man008" target="_blank" rel="noopener noreferrer">@pro_man008</a>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section id="contact" class="section container reveal">
+          <div class="section-head">
+            <span class="section-num">04</span>
+            <h2>Contact me</h2>
+            <p class="section-desc">AI, backend, automation, or data projects</p>
+          </div>
+          <div class="glass-strong contact-panel">
+            <div class="contact-grid">
+              <a class="contact-tile" data-contact="email" href="mailto:mohammad.work0076@gmail.com">
+                <span class="contact-icon" aria-hidden="true"><i class="fas fa-envelope"></i></span>
+                <span class="contact-label">Email</span>
+              </a>
+              <a class="contact-tile" data-contact="linkedin" href="https://www.linkedin.com/in/mohammadali-fathi-406ab6306/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="fab fa-linkedin-in"></i></span>
+                <span class="contact-label">LinkedIn</span>
+              </a>
+              <a class="contact-tile" data-contact="github" href="https://github.com/mohammadali008" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="fab fa-github"></i></span>
+                <span class="contact-label">GitHub</span>
+              </a>
+              <a class="contact-tile" data-contact="telegram" href="https://t.me/pro_man008" target="_blank" rel="noopener noreferrer">
+                <span class="contact-icon" aria-hidden="true"><i class="fab fa-telegram-plane"></i></span>
+                <span class="contact-label">Telegram</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
-      <footer class="footer">macv.top</footer>
+      <footer class="footer">MohammadAli Fathi · macv.top</footer>
     </div>
   </div>
   <script src="js/site.js"></script>

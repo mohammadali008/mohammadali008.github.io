@@ -255,7 +255,7 @@
     rec.onstop = () => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob(chunks, { type: "video/webm" }));
-      a.download = "macv-reel-fa.webm";
+      a.download = exportBtn.dataset.exportName || "macv-reel-fa.webm";
       a.click();
       exportBtn.disabled = false;
       playing = wasPlaying;

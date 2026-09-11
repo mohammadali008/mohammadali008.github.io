@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>محمدعلی فتحی | نسخه ریل</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/site-rail.css"/>
+</head>
+<body>
+  <p class="version-bar">نسخه‌ها: <a href="index.html">استاندارد</a> · <a href="version-rail.html" class="is-current">ریل کناری</a> · <a href="version-color.html">رنگی</a></p>
+
+  <div class="mobile-bar">
+    <a class="rail-brand" href="#top"><span></span> محمدعلی فتحی</a>
+    <button class="burger" id="burger" type="button"><i class="fas fa-bars"></i></button>
+  </div>
+
+  <div class="shell">
+    <aside class="rail">
+      <a class="rail-brand" href="#top"><span></span> محمدعلی فتحی</a>
+      <p class="rail-status">آماده برای پروژه</p>
+      <nav class="rail-nav" id="menu">
+        <a href="#about">درباره</a>
+        <a href="#video">ویدیو</a>
+        <a href="#resume">رزومه</a>
+        <a href="#contact">تماس</a>
+      </nav>
+      <div class="rail-foot">
+        <a class="btn btn-outline" href="index.html">نسخه استاندارد</a>
+        <a class="btn btn-outline" href="index_en.html">EN</a>
+      </div>
+    </aside>
+
+    <div class="main-flow">
+      <header class="hero-band" id="top">
+        <div class="hero-cine-bg" id="hero-cine-bg">
+          <img src="assets/reel-macv-01.png" class="is-active" alt=""/>
+          <img src="assets/reel-macv-02.png" alt=""/>
+          <img src="assets/reel-macv-03.png" alt=""/>
+        </div>
+        <div class="container hero-band-inner">
+          <h1 class="hero-title">محمدعلی فتحی</h1>
+          <p class="hero-lead">Python · Data · AI — بک‌اند و اتوماسیون</p>
+        </div>
+      </header>
+
+      <div class="container bento-intro">
+        <div class="profile-card"><img src="profile.jpg" alt=""/></div>
+        <div class="bento-stats glass-strong"><p style="margin:0;color:var(--muted)">۵+ سال تجربه · متن‌باز · Backend</p></div>
+        <div class="bento-actions">
+          <a class="btn btn-primary" href="#contact">تماس</a>
+          <a class="btn btn-outline" href="#video">ویدیو</a>
+        </div>
+      </div>
+
+      <main class="container">
+        <section id="about" class="section reveal">
+          <div class="section-head"><span class="section-num">01</span><h2>درباره</h2></div>
+          <div class="glass-strong"><p style="margin:0;color:var(--muted)">توسعه‌دهنده پایتون و تحلیلگر داده.</p></div>
+        </section>
+        <section id="video" class="section reveal">
+          <div class="section-head"><span class="section-num">02</span><h2>ویدیو</h2></div>
+          <div class="video-block">
+            <div class="reel-screen video-stage fx-glow">
+              <canvas class="reel-canvas" id="reel-canvas"></canvas>
+              <img class="reel-frame" src="assets/reel-macv-01.png" hidden alt=""/>
+              <img class="reel-frame" src="assets/reel-macv-02.png" hidden alt=""/>
+              <img class="reel-frame" src="assets/reel-macv-03.png" hidden alt=""/>
+              <div class="reel-overlay">
+                <div class="reel-meta" data-reel-caption><h3>برند</h3><p>سینمایی</p></div>
+                <div class="reel-bar">
+                  <button type="button" id="reel-toggle"><i class="fas fa-pause"></i></button>
+                  <div class="reel-dots"><button class="is-active"></button><button></button><button></button></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <button type="button" class="reel-tab reel-chip is-active" data-reel-index="0">برند</button>
+              <button type="button" class="reel-tab reel-chip" data-reel-index="1">کد</button>
+              <button type="button" class="reel-tab reel-chip" data-reel-index="2">داده</button>
+            </div>
+          </div>
+          <script type="application/json" id="reel-data">[{"title":"برند","text":""},{"title":"کد","text":""},{"title":"داده","text":""}]</script>
+        </section>
+        <section id="resume" class="section reveal"><div class="glass-strong"><p>رزومه — PDF در نسخه اصلی</p></div></section>
+        <section id="contact" class="section reveal"><a class="btn btn-primary" href="mailto:mohammad.work0076@gmail.com">ایمیل</a></section>
+      </main>
+      <footer class="site-foot">macv.top</footer>
+    </div>
+  </div>
+  <script src="js/site.js"></script>
+</body>
+</html>

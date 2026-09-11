@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>محمدعلی فتحی | نسخه رنگی</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&family=Rubik:wght@600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/site.css"/>
+  <link rel="stylesheet" href="css/site-color.css"/>
+</head>
+<body>
+  <p class="version-bar">نسخه‌ها: <a href="index.html">استاندارد</a> · <a href="version-rail.html">ریل کناری</a> · <a href="version-color.html" class="is-current">رنگی</a></p>
+  <div class="fx-aurora"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="logo" href="#top">MACV</a>
+      <nav class="nav" id="menu">
+        <a href="#about">درباره</a>
+        <a href="#video">ویدیو</a>
+        <a href="#contact">تماس</a>
+        <a class="nav-lang" href="index.html">استاندارد</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-media" id="hero-cine-bg">
+      <img src="assets/reel-brand-v2.png" class="is-active" alt=""/>
+      <img src="assets/reel-code-v2.png" alt=""/>
+      <img src="assets/reel-data-v2.png" alt=""/>
+    </div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1 class="type-display">محمدعلی <em class="type-gradient">فتحی</em></h1>
+        <p class="lead">قرمز · نارنجی · آبی — پورتفولیو رنگی</p>
+        <a class="btn btn-primary" href="#video">ویدیو</a>
+      </div>
+      <figure class="hero-portrait fx-card"><img src="profile.jpg" alt=""/></figure>
+    </div>
+  </section>
+
+  <div class="marquee-wrap"><div class="marquee-track"><span class="c-red">Python</span> · <span class="c-orange">Backend</span> · <span class="c-blue">Data</span> ·</div></div>
+
+  <main>
+    <div class="band-light">
+      <section id="about" class="section container reveal">
+        <header class="sec-head"><span class="sec-num">01</span><h2>درباره</h2></header>
+        <div class="panel">Python Developer و Data Analyst.</div>
+      </section>
+    </div>
+    <section id="video" class="section container reveal">
+      <header class="sec-head"><span class="sec-num">02</span><h2>ویدیو</h2></header>
+      <div class="reel-screen fx-glow">
+        <canvas id="reel-canvas" class="reel-canvas"></canvas>
+        <img class="reel-frame" src="assets/reel-brand-v2.png" hidden alt=""/>
+        <img class="reel-frame" src="assets/reel-code-v2.png" hidden alt=""/>
+        <img class="reel-frame" src="assets/reel-data-v2.png" hidden alt=""/>
+        <div class="reel-overlay">
+          <div class="reel-meta" data-reel-caption><h3>برند</h3><p>رنگی</p></div>
+          <div class="reel-bar">
+            <button id="reel-toggle" type="button"><i class="fas fa-pause"></i></button>
+            <div class="reel-dots"><button class="is-active"></button><button></button><button></button></div>
+          </div>
+        </div>
+      </div>
+      <div class="reel-chips">
+        <button class="reel-chip is-active" data-reel-index="0">برند</button>
+        <button class="reel-chip" data-reel-index="1">کد</button>
+        <button class="reel-chip" data-reel-index="2">داده</button>
+      </div>
+      <script type="application/json" id="reel-data">[{"title":"برند","text":""},{"title":"کد","text":""},{"title":"داده","text":""}]</script>
+    </section>
+    <div class="band-light">
+      <section id="contact" class="section container reveal">
+        <a class="tile" href="mailto:mohammad.work0076@gmail.com">ایمیل</a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-foot">macv.top</footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

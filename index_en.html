@@ -3,250 +3,94 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>MohammadAli Fathi | Python Developer & AI Specialist</title>
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet"/>
-  <style>
-    :root {
-      --bg: #121212;
-      --surface: #161616;         /* solid surface for mobile dropdown */
-      --accent: #ff6f00;
-      --highlight: #00bcd4;
-      --glass: rgba(255,255,255,0.05);
-      --glass-b: rgba(255,255,255,0.15);
-      --nav-h: 64px;
-      --shadow: 0 10px 30px rgba(0,0,0,.45);
-    }
-    *{box-sizing:border-box}
-    body {
-      margin: 0;
-      font-family: 'Inter', sans-serif;
-      background: linear-gradient(135deg,#1c1c1c,#2a2a2a);
-      color: #fff;
-      line-height: 1.7;
-      scroll-behavior: smooth;
-    }
-    a { color: inherit; text-decoration: none }
-
-    /* NAV */
-    nav {
-      position: fixed; top:0; inset-inline:0; height: var(--nav-h);
-      display:flex; align-items:center; justify-content:space-between;
-      padding: 0 1.25rem;
-      background: var(--glass);
-      border-bottom: 1px solid var(--glass-b);
-      backdrop-filter: blur(10px);
-      box-shadow: 0 2px 8px rgba(0,0,0,.25);
-      z-index:1000;
-    }
-    .menu { display:flex; gap:1.5rem; align-items:center; }
-    .menu a { font-weight:600; padding:.45rem .75rem; border-radius:8px; }
-    .menu a:hover { background: rgba(255,255,255,.06); }
-
-    .cta {
-      padding:.55rem 1rem; border-radius:10px; font-weight:700; color:#000;
-      background:linear-gradient(90deg,var(--accent),var(--highlight));
-      box-shadow: 0 4px 12px rgba(0,0,0,.35);
-    }
-
-    .burger {
-      display:none; border:0; background:transparent; font-size:1.5rem; color:#fff;
-    }
-
-    header {
-      padding-top: calc(var(--nav-h) + 2rem);
-      text-align: center;
-      background: var(--glass);
-      border-bottom:1px solid var(--glass-b);
-      box-shadow:0 4px 20px rgba(0,0,0,.3);
-      padding-bottom: 2rem;
-    }
-    .profile-pic {
-      width:160px; height:160px; border-radius:50%;
-      margin:0 auto 1rem;
-      background:url('https://cdn.imgurl.ir/uploads/q56915_profile02.png') center/cover no-repeat;
-      border:4px solid var(--accent);
-      box-shadow:0 0 25px rgba(255,111,0,.6);
-    }
-    header h1 {
-      font-size:2rem; font-weight:700;
-      background:linear-gradient(90deg,var(--accent),var(--highlight));
-      -webkit-background-clip:text;
-      -webkit-text-fill-color:transparent;
-    }
-
-    section {
-      padding:2.5rem 1rem;
-      border-bottom:1px solid var(--glass-b);
-      max-width:1100px; margin:auto;
-      scroll-margin-top:calc(var(--nav-h) + 10px);
-    }
-    h2 {
-      color:var(--highlight);
-      font-size:1.6rem;
-      margin-bottom:1rem;
-    }
-    ul{list-style:none; padding:0; margin:0}
-    ul li{margin:0 0 .6rem}
-    ul li::before{
-      content:"\f105"; font-family:"Font Awesome 6 Free"; font-weight:900;
-      color:var(--accent); margin-right:.5rem;
-    }
-
-    .skills-grid {max-width:800px; margin:auto;}
-    .skill{margin:1rem 0}
-    .skill-label{display:flex; justify-content:space-between; margin-bottom:.4rem}
-    .skill-bar{width:100%; height:12px; background:#333; border-radius:10px; overflow:hidden}
-    .skill-bar-fill{
-      height:100%;
-      background:linear-gradient(90deg,var(--accent),var(--highlight));
-      border-radius:10px;
-    }
-
-    .contact-icons{text-align:center; margin-top:1rem}
-    .contact-icons a{font-size:1.8rem; margin:0 .6rem; color:var(--accent); transition:color .2s}
-    .contact-icons a:hover{color:var(--highlight)}
-
-    /* Responsive */
-    @media (max-width:768px){
-      .burger{display:block}
-      .menu{
-        display:none; position:absolute; top:var(--nav-h); left:.5rem; right:.5rem;
-        flex-direction:column; background:var(--surface);           /* ✅ opaque */
-        padding:.75rem; gap:.5rem; border:1px solid var(--glass-b);
-        border-radius:12px; box-shadow:var(--shadow);
-      }
-      .menu.open{display:flex}
-
-      .menu a{ width:100%; text-align:center; padding:.75rem; }
-      .menu a:hover{ background: rgba(255,255,255,.06); }
-
-      /* ✅ make Persian button uniform on mobile */
-      .menu a.cta{
-        background:transparent; color:inherit; box-shadow:none;
-        padding:.75rem; border-radius:8px;
-      }
-
-      .cta{display:block; text-align:center} /* other CTAs in page */
-      header h1{font-size:1.35rem; line-height:1.8}
-      .profile-pic{width:120px; height:120px}
-    }
-  </style>
+  <title>MohammadAli Fathi | AI Engineer, Python/Django Backend &amp; Data</title>
+  <meta name="description" content="MohammadAli Fathi — 7+ years as AI engineer, Python/Django backend developer, automation engineer, and data analyst (technical &amp; financial). Portfolio at macv.top."/>
+  <link rel="canonical" href="https://macv.top/index_en.html"/>
+  <link rel="alternate" hreflang="fa" href="https://macv.top/"/>
+  <link rel="alternate" hreflang="en" href="https://macv.top/index_en.html"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/site.css"/>
 </head>
 <body>
-
-<nav>
-  <button class="burger" id="burger" aria-label="Open menu"><i class="fas fa-bars" aria-hidden="true"></i></button>
-  <div class="menu" id="menu" role="menu" aria-label="Main menu">
-    <a href="#about" role="menuitem">About</a>
-    <a href="#resume" role="menuitem">Resume</a>
-    <a href="#services" role="menuitem">Services</a>
-    <a href="#skills" role="menuitem">Skills</a>
-    <a href="#contact" role="menuitem">Contact</a>
-    <a href="index.html" class="cta" role="menuitem" aria-label="Switch to Persian">Persian</a>
+  <div class="mobile-bar">
+    <a class="rail-brand" href="#top"><span></span> MohammadAli Fathi</a>
+    <button class="burger" id="burger" type="button"><i class="fas fa-bars"></i></button>
   </div>
-</nav>
-
-<header>
-  <div class="profile-pic" aria-label="Profile image"></div>
-  <h1>MohammadAli Fathi | Python Developer, Data Analyst & AI Specialist</h1>
-</header>
-
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    I’m MohammadAli Fathi – a Python developer and data analyst with over 5 years of experience and open-source contribution.
-    My focus is on backend development, automation tools, and AI-powered solutions.
-  </p>
-</section>
-
-<section id="resume">
-  <h2>Resume</h2>
-  <ul>
-    <li>Bachelor in Statistics – University of Tehran (Public)</li>
-    <li>Python Developer (5+ years experience)</li>
-    <li>International Python Certificate – Tehran Institute of Technology</li>
-    <li>Data Analyst</li>
-    <li>Automation Engineer</li>
-    <li>Technical Consultant – PDN & Inoti</li>
-  </ul>
-</section>
-
-<section id="services">
-  <h2>Services</h2>
-  <ul>
-    <li>Backend Development</li>
-    <li>Data Analysis & Visualization</li>
-    <li>Smart Bot Development</li>
-    <li>Automation Systems</li>
-    <li>Video Editing</li>
-    <li>Social Media Management & SEO</li>
-  </ul>
-</section>
-
-<section id="skills">
-  <h2>Skills & Certificates</h2>
-  <div class="skills-grid">
-    <div class="skill"><div class="skill-label"><span>Python</span><span>90%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Django</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>SQL & Databases</span><span>70%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:70%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Data Analysis</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Telegram Bots</span><span>65%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:65%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Flutter</span><span>60%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:60%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>JavaScript & Web</span><span>60%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:60%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Video Editing</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:75%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Social Media & SEO</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:80%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>Advanced English Certificate</span><span>100%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:100%"></div></div></div>
-    <div class="skill"><div class="skill-label"><span>International Python Certificate</span><span>100%</span></div><div class="skill-bar"><div class="skill-bar-fill" style="width:100%"></div></div></div>
+  <div class="mobile-sheet" id="mobile-sheet" hidden>
+    <div class="mobile-sheet-panel">
+      <nav class="rail-nav menu" id="menu">
+        <a href="#about">About</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+        <a class="lang-switch" href="index.html">فارسی</a>
+      </nav>
+    </div>
   </div>
-</section>
+  <nav class="dock"><a href="#about"><i class="fas fa-user"></i></a><a href="#video"><i class="fas fa-play"></i></a><a href="#contact"><i class="fas fa-envelope"></i></a></nav>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <div class="contact-icons">
-    <a href="mailto:mohammad.work0076@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
-    <a href="https://www.linkedin.com/in/mohammadali-fathi-406ab6306/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-    <a href="https://github.com/mohammadali008" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://t.me/pro_man008" title="Telegram"><i class="fab fa-telegram"></i></a>
+  <div class="shell">
+    <aside class="rail">
+      <a class="rail-brand" href="#top"><span></span> MohammadAli Fathi</a>
+      <p class="rail-status"><i class="fas fa-circle"></i> Available</p>
+      <nav class="rail-nav">
+        <a href="#about">About</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="rail-foot"><a class="lang-switch" href="index.html">فارسی</a></div>
+    </aside>
+    <div class="main-flow">
+      <header class="hero-band" id="top">
+        <div class="hero-cine-bg" id="hero-cine-bg">
+          <img src="assets/reel-macv-01.png" class="is-active" alt=""/>
+          <img src="assets/reel-macv-02.png" alt=""/>
+          <img src="assets/reel-macv-03.png" alt=""/>
+        </div>
+        <div class="container hero-band-inner">
+          <h1 class="hero-title">MohammadAli <em>Fathi</em></h1>
+          <p class="hero-lead">7+ years — AI engineering, Python/Django backend, automation &amp; data analysis</p>
+        </div>
+      </header>
+      <div class="container bento-intro">
+        <figure class="profile-wrap">
+          <div class="profile-card glass-strong">
+            <img src="profile.jpg" width="184" height="184" alt="MohammadAli Fathi"/>
+          </div>
+        </figure>
+        <div class="glass-strong bento-stats"><p style="margin:0;color:var(--muted)">7+ years · AI · Django · Automation · Data</p></div>
+        <div class="bento-actions"><a class="btn btn-hot" href="#contact">Contact</a></div>
+      </div>
+      <main>
+        <section id="about" class="section container reveal"><div class="glass-strong prose-panel"><p>AI engineer and Python/Django backend developer with 7+ years of experience. I build automation workflows, APIs, and data pipelines for technical and financial analytics.</p></div></section>
+        <section id="video" class="section container reveal">
+          <div class="video-block">
+            <div class="video-stage">
+              <canvas id="reel-canvas" class="reel-canvas"></canvas>
+              <img class="reel-frame" src="assets/reel-macv-01.png" hidden alt=""/>
+              <img class="reel-frame" src="assets/reel-macv-02.png" hidden alt=""/>
+              <img class="reel-frame" src="assets/reel-macv-03.png" hidden alt=""/>
+              <div class="video-ui">
+                <div class="video-caption" data-reel-caption><h3>Brand</h3><p></p></div>
+                <div class="video-controls">
+                  <button id="reel-toggle" type="button"><i class="fas fa-pause"></i></button>
+                  <div class="video-dots"><button class="is-active"></button><button></button><button></button></div>
+                </div>
+              </div>
+            </div>
+            <div class="reel-tabs">
+              <button class="reel-tab is-active" data-reel-index="0">Brand</button>
+              <button class="reel-tab" data-reel-index="1">Code</button>
+              <button class="reel-tab" data-reel-index="2">Data</button>
+            </div>
+          </div>
+          <script type="application/json" id="reel-data">[{"title":"Brand","text":""},{"title":"Code","text":""},{"title":"Data","text":""}]</script>
+        </section>
+        <section id="contact" class="section container reveal"><a class="btn btn-hot" href="mailto:mohammad.work0076@gmail.com">Email</a></section>
+      </main>
+      <footer class="footer">macv.top</footer>
+    </div>
   </div>
-</section>
-
-<script>
-  // ====== Mobile menu toggle & accessibility ======
-  const burger = document.getElementById('burger');
-  const menu = document.getElementById('menu');
-  const burgerIcon = burger.querySelector('i');
-
-  function closeMenu(){
-    menu.classList.remove('open');
-    burgerIcon.classList.add('fa-bars');
-    burgerIcon.classList.remove('fa-xmark');
-  }
-
-  burger.addEventListener('click', ()=>{
-    const opened = menu.classList.toggle('open');
-    burgerIcon.classList.toggle('fa-bars');
-    burgerIcon.classList.toggle('fa-xmark');
-    if(opened){ menu.querySelector('a')?.focus(); }
-  });
-
-  // Close when clicking a link
-  document.querySelectorAll('#menu a').forEach(link=>{
-    link.addEventListener('click', closeMenu);
-  });
-
-  // Close on outside click
-  document.addEventListener('click', (e)=>{
-    if(menu.classList.contains('open')){
-      if(!menu.contains(e.target) && !burger.contains(e.target)) closeMenu();
-    }
-  });
-
-  // Close on ESC
-  document.addEventListener('keydown', (e)=>{
-    if(e.key === 'Escape' && menu.classList.contains('open')) closeMenu();
-  });
-</script>
-
+  <script src="js/site.js"></script>
 </body>
 </html>

@@ -1,0 +1,32 @@
+.type-display { font-weight: 900; letter-spacing: -0.03em; }
+.type-gradient {
+  font-style: normal;
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.band-light {
+  background: linear-gradient(180deg, #f6f3ff, #fff8f4);
+  color: var(--ink);
+  border-block: 1px solid rgba(59, 130, 246, 0.12);
+}
+.band-light .panel { background: rgba(255,255,255,0.85); color: var(--ink); border-color: rgba(59,130,246,0.15); }
+.band-light .sec-head h2 { color: var(--ink); }
+
+.marquee-wrap {
+  border-block: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(255,59,48,0.08), rgba(255,138,42,0.06), rgba(59,130,246,0.08));
+  overflow: hidden; padding: 0.6rem 0;
+}
+.marquee-track {
+  display: flex; width: max-content; gap: 2rem; animation: marquee 25s linear infinite;
+  font-weight: 800; font-size: 0.85rem; color: var(--muted);
+}
+.c-red { color: var(--red); }
+.c-orange { color: var(--orange); }
+.c-blue { color: var(--blue); }
+@keyframes marquee { to { transform: translateX(-50%); } }
+html[dir="rtl"] .marquee-track { animation-name: marquee-rtl; }
+@keyframes marquee-rtl { to { transform: translateX(50%); } }
